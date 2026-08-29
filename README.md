@@ -1,5 +1,7 @@
 # SPIE - Anonimização e Augmentation de Dados de Saúde
 
+PABLO DE SOUSA, REBECA MATEWANGA E MARIANA OCIREU
+
 Este projeto faz parte do ecossistema SPIE, focado na área de **Engenharia de Dados e Privacidade (LGPD)**. O algoritmo processa dados sensíveis de saúde — especificamente métricas de acompanhamento de ciclos menstruais — garantindo a privacidade dos indivíduos e gerando dados sintéticos para viabilizar análises estatísticas e treinamento de modelos de Machine Learning.
 
 ---
